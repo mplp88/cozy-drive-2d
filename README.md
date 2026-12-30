@@ -19,10 +19,10 @@ Cozy Drive 2D is a small driving game focused on enjoying the road at your own p
 
 | Key       | Action                  |
 | --------- | ----------------------- |
-| `W` / `↑` | Accelerate              |
-| `S` / `↓` | Brake / Reverse         |
-| `A` / `←` | Steer left              |
-| `D` / `→` | Steer right             |
+| `↑`       | Accelerate              |
+| `↓`       | Brake / Reverse         |
+| `←`       | Steer left              |
+| ``→`      | Steer right             |
 | `1` - `6` | Change maximum speed    |
 | `E`       | Turn engine on / off    |
 | `M`       | Toggle background music |
@@ -42,7 +42,7 @@ Cozy Drive 2D is a small driving game focused on enjoying the road at your own p
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/cozy-drive-2d.git
+   git clone https://github.com/mplp88/cozy-drive-2d.git
    ```
 
 2. Open the project folder in Visual Studio Code.
@@ -66,4 +66,4 @@ This is the first version of Cozy Drive 2D. The project is an ongoing experiment
 
 ## License
 
-[Add your preferred license here.]
+MIT License
