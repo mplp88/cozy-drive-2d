@@ -22,7 +22,7 @@ Cozy Drive 2D is a small driving game focused on enjoying the road at your own p
 | `↑`       | Accelerate              |
 | `↓`       | Brake / Reverse         |
 | `←`       | Steer left              |
-| ``→`      | Steer right             |
+| `→`       | Steer right             |
 | `1` - `6` | Change maximum speed    |
 | `E`       | Turn engine on / off    |
 | `M`       | Toggle background music |
