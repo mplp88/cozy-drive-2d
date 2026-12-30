@@ -1072,15 +1072,15 @@ function drawHUD() {
     textSize(11);
     textAlign(LEFT, TOP);
 
-    text('W / ↑   Acelerar', width - 198, 31);
-    text('S / ↓   Frenar', width - 198, 49);
-    text('A / ←   Girar izquierda', width - 198, 67);
-    text('D / →   Girar derecha', width - 198, 85);
-    text('ESC      Pausar / Continuar', width - 198, 103);
-    text('R           Reiniciar posición', width - 198, 121);
-    text('1 - 6      Velocidades', width - 198, 139);
-    text(`M           Música ${musicEnabled ? 'ON' : 'OFF'}`, width - 198, 155);
-    text(`E           Motor ${engineStarted ? 'ON' : 'OFF'}`, width - 198, 173);
+    text('↑       Acelerar', width - 198, 31);
+    text('↓       Frenar', width - 198, 49);
+    text('←       Girar izquierda', width - 198, 67);
+    text('→       Girar derecha', width - 198, 85);
+    text('ESC     Pausar / Continuar', width - 198, 103);
+    text('R       Reiniciar posición', width - 198, 121);
+    text('1 - 6   Velocidades', width - 198, 139);
+    text(`M       Música ${musicEnabled ? 'ON' : 'OFF'}`, width - 198, 155);
+    text(`E       Motor ${engineStarted ? 'ON' : 'OFF'}`, width - 198, 173);
 
     // Speed presets.
     fill(180);
